@@ -1,5 +1,11 @@
 # Immersive Town - changelog
 
+## 0.1.0 alpha 0.2.1 (hotfix)
+
+- Lava: every roof is the same dark ash (some were brown or pale).
+- Marketplace: the blue / lilac awnings and the gazebo roof are whole again on Dirt, Snow and Lava.
+- Lava at night: the yellow cloth trim and the gold statue no longer glow like lava.
+
 ## 0.1.0 alpha 0.2
 
 - New lands for Castle: Dirt and Lava. On Lava the river flows into the lava lake, the lava fall pours down, the lake churns, and rain hisses into steam.

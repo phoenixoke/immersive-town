@@ -1,4 +1,4 @@
-# Immersive Town 0.1.0 alpha 0.2
+# Immersive Town 0.1.0 alpha 0.2.1
 
 by Sinistral, co-authored by Claude
 
