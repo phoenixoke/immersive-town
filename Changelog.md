@@ -1,5 +1,15 @@
 # Immersive Town - changelog
 
+## 0.1.0 alpha 0.3
+
+- New land for Castle: Sand. Golden dunes and sandstone, a turquoise oasis lake fed by a spring waterfall, a sandstone peak far behind; dust on the roofs and sand drifts at the walls; every roof takes the same dusty brown as the cottages.
+- Sand weather: mist is a warm dust haze, the dry storm is a sandstorm (driven sand, a dust veil thicker in the distance, lightning, the brazier flames bend in the wind), and desert rain kicks up little dust puffs.
+- Lava steam (rain on lava) rewritten: it now rises from the whole lava surface - lake, fall and river - thin and soft near you, a denser haze far away.
+- Water on Dirt and Sand: the lake and the river were repainted (one smooth colour from the river into the lake), their shape now follows the original town 1:1, and the water stays one smooth body in every light and weather.
+- The buildings stand in the land on Dirt and Sand: their yards and the river banks blend into the ground.
+- Moon glitter only on liquid water: none on frozen Snow, none through land.
+- Fixes: a ghost shipyard pier in the Dirt / Sand lake removed; a white ghost of the statue base in the lake removed; the Capitol banner no longer turns pink at evening; grass no longer grows on the Sand roofs.
+
 ## 0.1.0 alpha 0.2.1 (hotfix)
 
 - Lava: every roof is the same dark ash (some were brown or pale).

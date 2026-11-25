@@ -4,7 +4,7 @@
 	},
 	"description": {
 		"short": {
-			"en_US": "Town screens live in their world: the land the town stands on, the time of day and the weather. PROOF OF CONCEPT - Castle only, on Grass, Snow, Dirt and Lava. DO NOT TRY IN YOUR BELOVED GAMES UNLESS YOU HATE YOUR GAMES."
+			"en_US": "Town screens live in their world: the land the town stands on, the time of day and the weather. PROOF OF CONCEPT - Castle only, on Grass, Snow, Dirt, Sand and Lava. DO NOT TRY IN YOUR BELOVED GAMES UNLESS YOU HATE YOUR GAMES."
 		},
 		"full": {
 			"en_US": "Readme.md"
@@ -16,7 +16,7 @@
 	},
 	"author": "Sinistral",
 	"homepage": "",
-	"mod_version": "0.1.0-alpha.0.2.1",
+	"mod_version": "0.1.0-alpha.0.3",
 	"priority": 0,
 	"platform": "era",
 	"info_version": "1.0",
