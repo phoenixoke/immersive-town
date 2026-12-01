@@ -10,7 +10,7 @@ Bug / Missing Texture / Weird Effect will be there. Some are intended, some are 
 
 ## DESCRIPTION
 
-**Differend Terrain, Different Town** : Your town lives in its world. Each town screen shows the land the town was built on, the hour of the day and the weather of the day.
+**Different Terrain, Different Town** : Your town lives in its world. Each town screen shows the land the town was built on, the hour of the day and the weather of the day.
 
 **Water.** The water lives: rivers flow into the lake, the lake drifts calm with the wind (choppier in rain and storms), and the waterfall crashes down with spray and mist (frozen on snow, a lava fall on lava). At midnight the moon casts a glittering column of light on the moving water.
 
