@@ -1,5 +1,16 @@
 # Immersive Town - changelog
 
+## 0.1.0 alpha 0.4
+
+- Castle now lives on every land. New: Swamp (wet marsh of peat, moss and reeds, dark peat-water lake, moss on the roofs), Rough (rocky badlands of tan gravel and boulders, clear stony water, dusty buildings), Highlands (green upland meadow with wildflowers, heather and firs under a snow-capped peak, blue-grey teal lake) and Subterranean (a warm cavern with a vaulted ceiling, sandstone spires, mushroom groves, glowing crystals and a deep still lake fed by an underground fall).
+- Underground light: the time of day falls through openings in the cavern ceiling as light shafts (golden noon, warm low dawn and dusk, faint moonbeams), with dust motes; rain falls only through the shafts, water drips from the rock; mushrooms and crystals glow, pulse and shed spores; the braziers always burn. No mist and no thunderstorm underground. `[Day] CaveEffects = 0` turns it off.
+- Weather for the new lands: Swamp ground fog and rain rings on the water, a sultry dry storm; Rough grey rain, valley haze and a light dust storm; Highlands cool mountain rain, valley fog thickening with distance and a windy storm.
+- Living water (two add-on plugins, WaterFlow and MoonlightCast, each with its own ini): rivers flow into the lake, the lake drifts with the wind, choppier in storms; the waterfall left of the castle crashes down with spray and mist; at midnight the moon casts a realistic glittering column on the moving water.
+- Building the Citadel, Castle or Shipyard no longer changes the lake: the lake stays exactly as the land shows it, on every land.
+- No sun disc is drawn any more (the base game's town screens never show one); the moon stays at midnight.
+- Fixes: with the castle or shipyard not built, no ghost river, blurred castle or block-cut mountains on the land; water lit as one smooth body at every time of day (no dark or light columns, no blocky water); a new building no longer blinks before it fades in; no faint light line along the ridges at midnight; the ship's masts and rigging, flag poles and roof finials are back; Swamp's Town Hall and Brotherhood roofs fixed.
+- Screenshots of the new lands.
+
 ## 0.1.0 alpha 0.3
 
 - New land for Castle: Sand. Golden dunes and sandstone, a turquoise oasis lake fed by a spring waterfall, a sandstone peak far behind; dust on the roofs and sand drifts at the walls; every roof takes the same dusty brown as the cottages.
