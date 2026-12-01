@@ -9,7 +9,6 @@
 - Building the Citadel, Castle or Shipyard no longer changes the lake: the lake stays exactly as the land shows it, on every land.
 - No sun disc is drawn any more (the base game's town screens never show one); the moon stays at midnight.
 - Fixes: with the castle or shipyard not built, no ghost river, blurred castle or block-cut mountains on the land; water lit as one smooth body at every time of day (no dark or light columns, no blocky water); a new building no longer blinks before it fades in; no faint light line along the ridges at midnight; the ship's masts and rigging, flag poles and roof finials are back; Swamp's Town Hall and Brotherhood roofs fixed.
-- Screenshots of the new lands.
 
 ## 0.1.0 alpha 0.3
 
